@@ -1,0 +1,28 @@
+{
+  "name": "unix-domain-socket",
+  "version": "0.1.0",
+  "description": "A Node.js project for working with Unix domain sockets",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js",
+    "client": "node client.js",
+    "server:windows": "node server-windows.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "unix",
+    "domain-socket",
+    "socket",
+    "ipc"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {}
+}
+
